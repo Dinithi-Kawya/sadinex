@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaDineX | Online Shopping</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    
+    <!-- Header / Navbar -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <a href="index.html">SaDineX</a>
+        </div>
+        <input type="text" placeholder="Search in SaDineX" class="search-bar" />
+        <nav class="nav-menu">
+          <a href="#">Save More on App</a>
+          <a href="#">Become a Seller</a>
+          <a href="#">Help</a>
+          <a href="#">Login</a>
+          <a href="#">Sign Up</a>
+        </nav>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </header>
+
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="banner">
+        <h2>🔥 Must Buy</h2>
+        <p>Shop Our Top Selling Products</p>
+        <button>Shop Now</button>
+      </div>
+    </section>
+
+    <!-- Flash Sale Section -->
+    <section class="flash-sale">
+      <h2>Most Popular</h2>
+      <div class="product-container" id="flash-products">
+        <!-- Products will be added here via JS -->
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+      <h2>Categories</h2>
+      <div class="category-container">
+        <div class="category">Men's Wear</div>
+        <div class="category">Lady's Wear</div>
+        <div class="category">Underpants</div>
+        <div class="category">Watches</div>
+        <div class="category">Bags</div>
+        <div class="category">shoes</div>
+        <div class="category">Accessories</div>
+      </div>
+    </section>
+
+      <!-- Our Products -->
+    <section class="just-for-you">
+      <h2>Our Products</h2>
+      <div class="product-container" id="recommended-products">
+        <!-- JS will add products here -->
+      </div>
+      <button class="load-more">Load More</button>
+    </section>
+
+    <!-- topup button-->
+     <button id="scrollTopBtn">↑</button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>Customer Care</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Returns & Refunds</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>About</h3>
+          <ul>
+            <li><a href="#">About SaDineX</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Payment Methods</h3>
+          <img src="visa-card.png" class="payment-icon" />
+          <img src="mastercard_curved_icon.png" class="payment-icon" />
+        </div>
+        <div class="footer-column">
+          <h3>Get the App</h3>
+          <div class="app-badges">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" />
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" />
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; SaDineX — All Rights Reserved.
+      </div>
+
+      <script>
+        // Optional: Set current year automatically
+        document.addEventListener("DOMContentLoaded", () => {
+          const year = new Date().getFullYear();
+          document.querySelector(".footer-bottom").innerHTML = `&copy; ${year} SaDineX — All Rights Reserved.`;
+        });
+      </script>
+
+    </footer>
+    <script src="assets/js/script.js"></script>
+
+  </body>
+
+</html>

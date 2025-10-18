@@ -1,0 +1,398 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f8f8;
+}
+
+/* Header
+header {
+  background-color: #ff6600;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}*/
+
+.search-bar {
+  flex: 5;
+  margin: 0 20px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(to right, #0040ff, #0099ff);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Flash Sale */
+.flash-sale {
+  padding: 20px;
+}
+
+.flash-sale h2 {
+  margin-bottom: 10px;
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.product p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.product {
+  background-color: white;
+  border-radius: 6px;
+  padding: 10px;
+  width: 180px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s, opacity 0.5s;
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* Categories */
+.categories {
+  padding: 20px;
+  background: white;
+}
+
+.category-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.category {
+  background-color: #eee;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+  /* just-for-you */
+.just-for-you {
+  padding: 20px;
+  background: #fff;
+  margin-top: 10px;
+}
+
+.just-for-you h2 {
+  margin-bottom: 15px;
+}
+
+.just-for-you .product-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.load-more {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 20px;
+  border: none;
+  background-color: #ff6600;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.load-more:hover {
+  background-color: #e65c00;
+}
+
+
+/* Footer */
+.site-footer {
+  background-color: #060a30;
+  color: #ccc;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+}
+
+.footer-column h3 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+.payment-icon {
+  display:inline;
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+.app-badges img {
+  height: 40px;
+  display:inline;
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  text-align: center;
+  padding: 15px 10px;
+  color: #aaa;
+}
+
+
+/* ===== Responsive Design ===== */
+
+/* Small screens - phones */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .search-bar {
+    width: 100%;
+    margin: 0;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero {
+    padding: 30px 15px;
+  }
+
+  .product-container {
+    justify-content: center;
+  }
+
+  .product {
+    width: 45%; /* two products per row */
+  }
+
+  .category-container {
+    justify-content: center;
+  }
+
+  .category {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .load-more {
+    width: 100%;
+  }
+}
+
+/* Medium screens - tablets */
+@media (min-width: 601px) and (max-width: 992px) {
+  header {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .search-bar {
+    width: 60%;
+  }
+
+  .product {
+    width: 30%; /* three products per row */
+  }
+
+  .category-container {
+    justify-content: center;
+  }
+}
+
+/* Large screens - desktop */
+@media (min-width: 993px) {
+  .product {
+    width: 180px; /* fixed size */
+  }
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Basic header & nav layout */
+.header {
+  background-color: #060a30;
+  color: white;
+  position: sticky;
+  padding: 20px 20px;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+display: flex;
+align-items: center;
+justify-content: space-between; /* keeps logo left, nav right */
+padding: 10px 20px;
+flex-wrap: wrap;
+}
+
+.nav-menu {
+display: flex;
+gap: 15px;
+justify-content: flex-end; /* optional */
+flex-grow: 1;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.logo a{
+  color: white;
+  text-decoration: none;
+}
+
+.nav-menu {
+margin-left: auto;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  transition: background-color 0.2s;
+}
+
+.nav-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+/* Hamburger icon - hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.hamburger .bar {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  margin: 4px 0;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+/* Mobile / small screen rules */
+@media (max-width: 768px) {
+  .nav-menu {
+    position: absolute;
+    top: 60px;  /* adjust depending on header height */
+    right: 0;
+    background-color: #060a30;
+    flex-direction: column;
+    width: 200px;
+    display: none;  /* hide by default */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+
+  .nav-menu.active {
+    display: flex;  /* when toggled, show menu */
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+/* Add this in CSS */
+
+.hamburger.open .bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburger.open .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open .bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+  /* Topup button */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 100px;
+  right: 10px;
+  padding: 12px 20px;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+}
+
+#scrollTopBtn:hover {
+  background: #e65c00;
+}
